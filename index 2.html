@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>المجزر</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&family=Cairo:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="game">
+<canvas id="view"></canvas>
+<div id="vig"></div><div id="flash"></div><div id="pulse"></div>
+<div id="slats" hidden></div>
+<div id="hud" hidden>
+ <div id="goal"></div><div id="clock">15:00</div><div id="msg"></div><div id="dot"></div><button id="pause" class="gear" aria-label="الإعدادات"></button><div id="fps" hidden></div><div id="pips"></div><div id="meter"><b id="danger"></b></div>
+ <div id="stick"><div id="knob"></div></div>
+ <button class="btn main" id="act" hidden></button>
+ <button class="btn" id="run">اجري</button>
+ <button class="btn" id="light">النور</button><button class="btn" id="bagbtn">شنطة</button>
+ <button class="btn" id="throw" hidden>ارمي</button><button class="btn" id="meat" hidden>حط اللحمة</button><div id="bat"><span class="cell"><i id="bfill"></i></span><span id="keytag" hidden>مفتاح</span></div><div id="noise" hidden></div>
+</div>
+<div class="screen" id="screen"><div class="box" id="box"></div></div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
